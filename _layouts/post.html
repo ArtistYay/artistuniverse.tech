@@ -41,6 +41,9 @@ layout: default
 
     <div class="post-content entry-content">
       {{ content }}
+      {%- unless page.comments == false %}
+      {% include comments.html %}
+      {%- endunless %}
     </div>
   </div>
 </article>

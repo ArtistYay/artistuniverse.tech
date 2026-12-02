@@ -1,0 +1,61 @@
+{%- comment -%}
+  Post comments via giscus (https://giscus.app). Comments are stored as GitHub Discussions
+  in ArtistYay/artistuniverse.tech, category "Announcements" (only the owner and the giscus
+  app can start threads there; visitors can only reply). Readers need a GitHub account.
+
+  - One thread per post, matched by URL path. If a post's URL changes, its old thread
+    won't attach automatically.
+  - Turn comments off on a single post with `comments: false` in its front matter.
+  - Third-party code: giscus.app/client.js loads on post pages. The comment UI itself runs
+    in an iframe on giscus.app, isolated from this site.
+{%- endcomment -%}
+<section class="post-comments" aria-labelledby="comments-heading">
+  <h2 id="comments-heading" class="post-comments-title">Comment section</h2>
+  <p class="post-comments-note">Sorry babes, you have to sign into Github to comment. Feel free to let me know what's on your mind!</p>
+  <div id="giscus-container"></div>
+  <noscript>
+    <p>Comments need JavaScript. You can also join the conversation on
+      <a href="https://github.com/ArtistYay/artistuniverse.tech/discussions">GitHub Discussions</a>.</p>
+  </noscript>
+</section>
+
+<script>
+(function () {
+  var container = document.getElementById('giscus-container');
+  if (!container) return;
+
+  // Match the site's light/dark toggle (<html data-theme="...">)
+  function giscusTheme() {
+    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'noborder_dark' : 'noborder_light';
+  }
+
+  var s = document.createElement('script');
+  s.src = 'https://giscus.app/client.js';
+  s.async = true;
+  s.crossOrigin = 'anonymous';
+  var attrs = {
+    'data-repo': 'ArtistYay/artistuniverse.tech',
+    'data-repo-id': 'R_kgDOPjbrOw',
+    'data-category': 'Announcements',
+    'data-category-id': 'DIC_kwDOPjbrO84DMcaN',
+    'data-mapping': 'pathname',
+    'data-strict': '1',
+    'data-reactions-enabled': '1',
+    'data-emit-metadata': '0',
+    'data-input-position': 'bottom',
+    'data-theme': giscusTheme(),
+    'data-lang': 'en',
+    'data-loading': 'lazy'
+  };
+  Object.keys(attrs).forEach(function (k) { s.setAttribute(k, attrs[k]); });
+  container.appendChild(s);
+
+  // When the visitor flips the theme toggle, tell the giscus iframe to switch too
+  new MutationObserver(function () {
+    var frame = document.querySelector('iframe.giscus-frame');
+    if (frame && frame.contentWindow) {
+      frame.contentWindow.postMessage({ giscus: { setConfig: { theme: giscusTheme() } } }, 'https://giscus.app');
+    }
+  }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+})();
+</script>

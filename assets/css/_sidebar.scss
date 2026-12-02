@@ -187,17 +187,53 @@
 // TAG COLOURS - one colour per topic, used in the sidebar and in "Previous Articles".
 // To colour a new tag, add a line: "tagname": (light background, dark text).
 // The tag name must be lowercase with dashes (like Jekyll's slugify).
+// Families share one colour: everything Microsoft is blue, everything AI is magenta,
+// everything DevOps is lime, everything networking is stone. To add a tag to a family,
+// use the family variable,
+// e.g.  "microsoft-defender": $tag-microsoft,
+// Tags are case-sensitive in Jekyll: "AWS" and "aws" become two separate tags, so stick
+// to one spelling per tag in your posts.
 // ---------------------------------------------------------------------------------------
 
+$tag-microsoft: (#dbeafe, #1e40af);  // blue
+$tag-ai:        (#fae8ff, #86198f);  // magenta
+$tag-devops:    (#ecfccb, #3f6212);  // lime
+$tag-networking: (#e7e5e4, #44403c); // stone
+
 $tag-colors: (
-  "ai":            (#ede9fe, #5b21b6),  // purple
-  "aws":           (#ffedd5, #9a3412),  // orange
-  "azure":         (#dbeafe, #1e40af),  // blue
-  "career":        (#fce7f3, #9d174d),  // pink
-  "cloud":         (#e0f2fe, #075985),  // sky blue
-  "cybersecurity": (#fee2e2, #991b1b),  // red
-  "labs":          (#dcfce7, #166534),  // green
-  "microsoft":     (#ccfbf1, #115e59)   // teal
+  // Microsoft family (blue)
+  "microsoft":          $tag-microsoft,
+  "azure":              $tag-microsoft,
+  "microsoft-azure":    $tag-microsoft,
+  "microsoft-sentinel": $tag-microsoft,
+  "microsoft-entra-id": $tag-microsoft,
+  "active-directory":   $tag-microsoft,
+  "windows-server":     $tag-microsoft,
+  "group-policy":       $tag-microsoft,
+
+  // AI family (magenta)
+  "ai":          $tag-ai,
+  "ai-security": $tag-ai,
+  "rag":         $tag-ai,
+
+  // DevOps family (lime)
+  "devops":         $tag-devops,
+  "devsecops":      $tag-devops,
+  "github-actions": $tag-devops,
+  "terraform":      $tag-devops,
+
+  // Networking family (stone)
+  "networking": $tag-networking,
+  "pfsense":    $tag-networking,
+
+  // Everything else keeps its own colour
+  "aws":                            (#ffedd5, #9a3412),  // orange
+  "cloud":                          (#e0f2fe, #075985),  // sky blue
+  "cybersecurity":                  (#fee2e2, #991b1b),  // red
+  "career":                         (#fce7f3, #9d174d),  // pink
+  "labs":                           (#dcfce7, #166534),  // green
+  "identity-and-access-management": (#e0e7ff, #3730a3),  // indigo (your IAM post is about AWS IAM)
+  "python":                         (#d1fae5, #065f46)   // emerald
 );
 
 @each $name, $pair in $tag-colors {
