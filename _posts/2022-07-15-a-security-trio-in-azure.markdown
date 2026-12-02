@@ -3,7 +3,7 @@ layout: post
 title: "A Security Trio in Azure"
 date: 2022-07-15 15:10:44 +0000
 categories: Cybersecurity
-tags: [azure,cloud]
+tags: [Microsoft Azure,cloud]
 author: admin
 ---
 

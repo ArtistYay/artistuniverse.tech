@@ -3,7 +3,7 @@ layout: post
 title:  "Defeating the “Midnight” 🌚 Breach | Microsoft CCP Blue Team CTF"
 date:   2026-02-10
 categories: Cybersecurity
-tags: [azure, cloud]
+tags: [Microsoft Azure, cloud]
 ---
 
 Participating in the Microsoft CCP Blue Team CTF provided a deep dive into a sophisticated multi-stage attack involving credential theft, lateral movement, and cloud exfiltration. Below is a detailed breakdown of the investigation, from the initial phishing email to the eventual compromise of ADFS certificates.

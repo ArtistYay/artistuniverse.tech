@@ -203,12 +203,10 @@ $tag-networking: (#e7e5e4, #44403c); // stone
 $tag-colors: (
   // Microsoft family (blue)
   "microsoft":          $tag-microsoft,
-  "azure":              $tag-microsoft,
   "microsoft-azure":    $tag-microsoft,
   "microsoft-sentinel": $tag-microsoft,
   "microsoft-entra-id": $tag-microsoft,
   "active-directory":   $tag-microsoft,
-  "windows-server":     $tag-microsoft,
   "group-policy":       $tag-microsoft,
 
   // AI family (magenta)

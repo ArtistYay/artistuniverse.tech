@@ -3,7 +3,7 @@ layout: post
 title:  "My Experience with the Ninjas of Microsoft 🥷🏾"
 date:   2025-12-20 15:11:36 -0500
 categories: Cybersecurity
-tags: [microsoft, azure ,cloud]
+tags: [microsoft, Microsoft Azure ,cloud]
 ---
 ## Hackathon
 

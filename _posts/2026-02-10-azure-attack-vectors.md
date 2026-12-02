@@ -3,7 +3,7 @@ layout: post
 title:  "Azure Attack Vectors 🤺"
 date:   2026-02-10
 categories: Cybersecurity
-tags: [azure, cloud]
+tags: [Microsoft Azure, cloud]
 ---
 
 ## Azure Attack Vectors: Identity, Infrastructure, and Persistence

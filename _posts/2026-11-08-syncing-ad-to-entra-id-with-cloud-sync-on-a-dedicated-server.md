@@ -4,9 +4,9 @@ title: 'Syncing AD to Entra ID with Cloud Sync on a dedicated server'
 date: 2026-11-08 12:00:00 -0500
 categories: Cybersecurity
 tags:
+  - Active Directory
   - Cybersecurity
   - Microsoft Entra ID
-  - Active Directory
 ---
 
 I wanted on-prem Active Directory users to sign in to Microsoft Entra ID with the same password, without running a federation server. That's Microsoft Entra Cloud Sync with password hash synchronization. I first installed the sync agent on the domain controller to get it working, then moved it to its own server.

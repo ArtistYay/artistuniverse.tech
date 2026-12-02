@@ -3,7 +3,7 @@ layout: post
 title: "Terraform in Azure"
 date: 2022-07-19 00:42:42 +0000
 categories: Software Development
-tags: [azure,cloud]
+tags: [Microsoft Azure,cloud]
 author: admin
 ---
 

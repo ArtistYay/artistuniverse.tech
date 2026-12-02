@@ -4,8 +4,8 @@ title: 'A Group Policy baseline for domain workstations'
 date: 2026-10-25 12:00:00 -0500
 categories: Cybersecurity
 tags:
-  - Cybersecurity
   - Active Directory
+  - Cybersecurity
   - Group Policy
 ---
 

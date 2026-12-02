@@ -4,8 +4,8 @@ title: 'Renaming a hybrid-joined computer without Domain Admin'
 date: 2026-12-01 12:00:00 -0500
 categories: Cybersecurity
 tags:
-  - Cybersecurity
   - Active Directory
+  - Cybersecurity
   - Microsoft Entra ID
 ---
 
