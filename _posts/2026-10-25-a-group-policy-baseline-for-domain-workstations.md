@@ -2,11 +2,12 @@
 layout: post
 title: 'A Group Policy baseline for domain workstations'
 date: 2026-10-25 12:00:00 -0500
-categories: Cybersecurity
+categories: Sysadmin
 tags:
-  - Active Directory
-  - Cybersecurity
-  - Group Policy
+  - active directory
+  - cybersecurity
+  - group policy
+  - microsoft
 ---
 
 Before any workstation joined the domain, I wanted four controls in place: a password policy, a short list of who's allowed to be local admin, application control that blocks programs from user-writable folders, and audit logging that a SIEM can use later. All four are Group Policy, and three of them link to the Workstations OU.

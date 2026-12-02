@@ -3,8 +3,9 @@ layout: post
 title: "Deep Blue"
 date: 2022-01-17 19:17:36 +0000
 categories: Cybersecurity
-tags: [labs]
-author: admin
+tags:
+  - cybersecurity
+  - labs
 ---
 
 Deep Blue is one of the most straightforward challenges in the Blue Teams Labs. It focuses on understanding Windows Event codes and analyzing command history. Throughout this challenge, I learned how to identify Meterpreter, a tool that allows attackers to control a victim's computer by running an invisible shell and establishing a reverse communication channel.

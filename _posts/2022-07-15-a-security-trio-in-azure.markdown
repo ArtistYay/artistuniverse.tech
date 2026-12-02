@@ -2,9 +2,15 @@
 layout: post
 title: "A Security Trio in Azure"
 date: 2022-07-15 15:10:44 +0000
-categories: Cybersecurity
-tags: [Microsoft Azure,cloud]
-author: admin
+categories: Cloud Security
+tags:
+  - cybersecurity
+  - microsoft azure
+  - cloud
+  - active directory
+  - microsoft sentinel
+  - microsoft entra id
+  - microsoft
 ---
 
 Protecting a cloud environment requires more than a firewall and a prayer. Microsoft Azure has built an interconnected set of security services that — when used together — give you visibility, control, and response capability across identities, devices, data, and cloud workloads. In this post, I'll break down four of those services: **Azure Active Directory**, **Microsoft Sentinel**, **Microsoft Defender**, and **Microsoft Purview**, and explain how they all fit together.

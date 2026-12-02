@@ -3,8 +3,9 @@ layout: post
 title: "Network Analysis ~ Ransomware"
 date: 2022-01-23 16:55:59 +0000
 categories: Cybersecurity
-tags: [labs]
-author: admin
+tags:
+  - cybersecurity
+  - networking
 ---
 
 Ransomware remains one of the most prevalent cybersecurity threats globally. It's malware designed to deny legitimate users access to their systems and demand payment (a "ransom") for restoration. There are several types of ransomware, including:

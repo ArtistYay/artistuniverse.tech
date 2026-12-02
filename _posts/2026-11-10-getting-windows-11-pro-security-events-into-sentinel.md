@@ -4,9 +4,11 @@ title: 'Getting Windows 11 Pro security events into Microsoft Sentinel'
 date: 2026-11-10 12:00:00 -0500
 categories: Cybersecurity
 tags:
-  - Cybersecurity
-  - Microsoft Sentinel
-  - Microsoft Entra ID
+  - cybersecurity
+  - microsoft sentinel
+  - microsoft entra id
+  - identity and access management
+  - microsoft
 ---
 
 I wanted Windows Security events from a domain-joined Windows 11 Pro workstation in Microsoft Sentinel. The usual route for an on-prem machine is Azure Arc plus the Azure Monitor Agent extension. On Windows 11 Pro, that route doesn't work, and the supported one runs through Microsoft Entra hybrid join.

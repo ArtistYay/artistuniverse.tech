@@ -2,9 +2,12 @@
 layout: post
 title: "AWS Secrets Manager"
 date: 2022-07-04 11:24:34 +0000
-categories: Cybersecurity
-tags: [aws,cloud]
-author: admin
+categories: Cloud Security
+tags:
+  - cybersecurity
+  - aws
+  - identity and access management
+  - cloud
 ---
 
 Hardcoded credentials are one of the most common and most dangerous mistakes in cloud development. When your application needs to talk to a database or external service, where should those credentials live? Not in your source code, and definitely not committed to a repo. That's where **AWS Secrets Manager** comes in. In this post, I'll cover what Secrets Manager is and walk through a hands-on lab showing how to use it to authenticate a Lambda function to an RDS database.

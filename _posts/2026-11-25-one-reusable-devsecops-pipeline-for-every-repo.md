@@ -2,11 +2,12 @@
 layout: post
 title: 'One reusable DevSecOps pipeline for every repo'
 date: 2026-11-25 14:00:00 -0500
-categories: Cybersecurity
+categories: DevSecOps
 tags:
-  - Cybersecurity
-  - DevSecOps
-  - GitHub Actions
+  - cybersecurity
+  - devsecops
+  - devops
+  - github actions
 ---
 
 I had three repos with pre-commit hooks and the same checks copied between them. I wanted one public library of GitHub Actions workflows that every repo calls: secret scanning, Python static analysis, and Terraform checks. Each repo's CI file shrinks to a few lines, and a scanner upgrade happens in one place.

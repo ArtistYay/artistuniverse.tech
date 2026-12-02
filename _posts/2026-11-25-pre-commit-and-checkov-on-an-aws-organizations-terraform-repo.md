@@ -2,12 +2,12 @@
 layout: post
 title: 'Pre-commit and Checkov on an AWS Organizations Terraform repo'
 date: 2026-11-25 12:00:00 -0500
-categories: Cybersecurity
+categories: DevSecOps
 tags:
-  - Cybersecurity
+  - cybersecurity
   - aws
-  - DevSecOps
-  - Terraform
+  - devsecops
+  - terraform
 ---
 
 My AWS Organization is managed with Terraform, using an open source landing zone module. That repo has admin reach over every account in the org, so I wanted checks that run before anything gets committed: secrets, state files, formatting, validation, and misconfigurations. That's pre-commit, plus Checkov, plus a decision about what to do with Checkov's findings.

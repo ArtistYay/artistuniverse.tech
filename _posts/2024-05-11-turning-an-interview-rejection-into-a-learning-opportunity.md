@@ -2,9 +2,10 @@
 layout: post
 title: "Turning an Interview Rejection into a Learning Opportunity"
 date: 2024-05-11 19:17:36 +0000
-categories: Interviewing
-tags: [Career]
-author: admin
+categories: Career
+permalink: /interviewing/2024/05/11/turning-an-interview-rejection-into-a-learning-opportunity.html
+tags:
+  - cybersecurity
 ---
 
 Sure, that initial rejection email can sting but let me tell you about a recent Cloud Security Engineer interview that turned into a valuable learning experience.

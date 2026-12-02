@@ -2,8 +2,14 @@
 layout: post
 title:  "Azure Attack Vectors 🤺"
 date:   2026-02-10
-categories: Cybersecurity
-tags: [Microsoft Azure, cloud]
+categories: Cloud Security
+tags:
+  - cybersecurity
+  - microsoft azure
+  - cloud
+  - microsoft entra id
+  - identity and access management
+  - microsoft
 ---
 
 ## Azure Attack Vectors: Identity, Infrastructure, and Persistence

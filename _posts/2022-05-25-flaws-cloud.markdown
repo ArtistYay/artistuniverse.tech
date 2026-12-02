@@ -2,9 +2,11 @@
 layout: post
 title: "Flaws.Cloud CTF Writeup"
 date: 2022-05-25 16:12:13 +0000
-categories: Cybersecurity
-tags: [aws,cloud]
-author: admin
+categories: Cloud Security
+tags:
+  - cybersecurity
+  - aws
+  - cloud
 ---
 
 What does a misconfigured S3 bucket, a leaked AWS key buried in git history, and an unprotected EC2 snapshot all have in common? They're all real-world cloud security mistakes and they're all exploitable in [flaws.cloud](http://flaws.cloud), a free AWS security challenge built by Scott Piper. In this writeup, I walk through all 6 levels, covering the vulnerabilities, the commands used to exploit them, and the key lessons for defenders. Big thank you to Day for introducing me to this challenge!

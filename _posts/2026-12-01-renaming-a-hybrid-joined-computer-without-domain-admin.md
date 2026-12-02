@@ -2,11 +2,13 @@
 layout: post
 title: 'Renaming a hybrid-joined computer without Domain Admin'
 date: 2026-12-01 12:00:00 -0500
-categories: Cybersecurity
+categories: Sysadmin
 tags:
-  - Active Directory
-  - Cybersecurity
-  - Microsoft Entra ID
+  - active directory
+  - cybersecurity
+  - microsoft entra id
+  - identity and access management
+  - microsoft
 ---
 
 I wanted a workstation admin group that can rename PCs without anyone touching Domain Admin. The group should be local admin on every computer in the Workstations OU, able to rename those computers in AD, and have no rights anywhere else. It took two permission fixes and one missing Entra device to get there.

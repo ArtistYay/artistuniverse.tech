@@ -2,9 +2,13 @@
 layout: post
 title: "Terraform in Azure"
 date: 2022-07-19 00:42:42 +0000
-categories: Software Development
-tags: [Microsoft Azure,cloud]
-author: admin
+categories: DevOps
+permalink: /software/development/2022/07/19/terraform-in-azure.html
+tags:
+  - terraform
+  - devops
+  - microsoft azure
+  - microsoft
 ---
 
 Infrastructure as Code is one of those skills that looks intimidating at first but clicks quickly once you start using it. In this post, I walk through the core Terraform workflow `init`, `fmt`, `validate`, `plan`, `apply`, and `destroy` using Azure as the target provider. I ran all of this from Azure Cloud Shell, which makes it dead simple to get started without installing anything locally. Nothing too extravagant just a solid refresher on the fundamentals.

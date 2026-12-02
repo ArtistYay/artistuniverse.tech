@@ -208,6 +208,9 @@ $tag-colors: (
   "microsoft-entra-id": $tag-microsoft,
   "active-directory":   $tag-microsoft,
   "group-policy":       $tag-microsoft,
+  "microsoft-copilot":  $tag-microsoft,
+  "microsoft-purview":  $tag-microsoft,
+  "microsoft-xdr":      $tag-microsoft,
 
   // AI family (magenta)
   "ai":          $tag-ai,
@@ -223,6 +226,12 @@ $tag-colors: (
   // Networking family (stone)
   "networking": $tag-networking,
   "pfsense":    $tag-networking,
+
+  // Categories (the label next to each post in "Previous Articles" on the homepage).
+  // Cybersecurity, DevOps, DevSecOps and Career reuse the tag colours of the same name.
+  "cloud-security":       (#e0f2fe, #075985),  // sky blue, like cloud
+  "generative-ai":        $tag-ai,
+  "sysadmin":             (#e2e8f0, #334155),  // slate
 
   // Everything else keeps its own colour
   "aws":                            (#ffedd5, #9a3412),  // orange

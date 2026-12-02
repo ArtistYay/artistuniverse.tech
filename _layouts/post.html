@@ -78,6 +78,16 @@ layout: default
     opener = null;
   }
 
+  // Wrap each table so wide ones scroll sideways on small screens
+  // while the table itself keeps normal full-width layout (see .table-scroll in _post.scss)
+  document.querySelectorAll('.post-content table').forEach(function (table) {
+    if (table.parentElement.classList.contains('table-scroll')) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'table-scroll';
+    table.parentNode.insertBefore(wrap, table);
+    wrap.appendChild(table);
+  });
+
   document.querySelectorAll('.post-content img').forEach(function (img) {
     img.classList.add('lightbox-trigger');
     // Keyboard users: Tab to an image, Enter/Space to enlarge

@@ -64,9 +64,14 @@ title: Home
           <li>
             <span class="article-date">{{ post.date | date: "%b %d, %Y" }}</span>
             <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            {% for tag in post.tags limit:1 %}
-              <span class="article-tag tag-{{ tag | slugify }}">{{ tag }}</span>
-            {% endfor %}
+            {%- comment -%}
+              Label = the post's category. Jekyll splits "Cloud Security" into two
+              categories, so join them back. Colours come from $tag-colors in _sidebar.scss.
+            {%- endcomment -%}
+            {%- assign category = post.categories | join: " " -%}
+            {%- if category != "" %}
+              <span class="article-tag tag-{{ category | slugify }}">{{ category }}</span>
+            {%- endif %}
           </li>
           {% endfor %}
         </ul>

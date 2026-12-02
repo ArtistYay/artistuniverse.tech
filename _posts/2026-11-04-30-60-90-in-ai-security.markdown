@@ -2,9 +2,14 @@
 layout: post
 title: "30/60/90 days in AI security"
 date: 2026-11-04 12:00:00 -0500
-categories: Cybersecurity
-tags: [AI, Cybersecurity]
-author: admin
+categories: AI Security
+tags:
+  - cybersecurity
+  - microsoft azure
+  - microsoft copilot
+  - microsoft sentinel
+  - cloud
+  - microsoft
 ---
 
 # My first 90 days in AI security: the plan versus what happened

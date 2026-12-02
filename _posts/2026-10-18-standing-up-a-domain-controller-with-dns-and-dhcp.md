@@ -2,10 +2,12 @@
 layout: post
 title: 'Standing up a domain controller with DNS forwarding and DHCP'
 date: 2026-10-18 12:00:00 -0500
-categories: Cybersecurity
+categories: Sysadmin
 tags:
-  - Active Directory
-  - Cybersecurity
+  - active directory
+  - cybersecurity
+  - networking
+  - microsoft
 ---
 
 I wanted one Windows Server box to own identity, name resolution and IP addressing for a whole network, with a firewall going back to routing and filtering only. That's the usual enterprise split, and it sets up everything that comes later: Group Policy, hybrid identity with Entra ID, and logging.

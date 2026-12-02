@@ -2,11 +2,12 @@
 layout: post
 title: 'Measuring retrieval in a RAG over my own notes'
 date: 2026-11-25 16:00:00 -0500
-categories: Cybersecurity
+categories: Generative AI
 tags:
-  - AI Security
-  - RAG
-  - Python
+  - cybersecurity
+  - rag
+  - ai
+  - python
 ---
 
 I built a retrieval-augmented generation (RAG) Q&A bot over my own build notes, in plain Python with no framework, so I could see every step. The part that taught me the most was measuring retrieval on its own. The fix that took the hit rate from 87% to 100% wasn't a better model. It was keeping more chunks.

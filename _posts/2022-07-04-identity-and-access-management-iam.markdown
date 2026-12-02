@@ -2,9 +2,12 @@
 layout: post
 title: "Identity and Access Management (IAM)"
 date: 2022-07-04 11:26:28 +0000
-categories: Cybersecurity
-tags: [aws,cloud]
-author: admin
+categories: Cloud Security
+tags:
+  - cybersecurity
+  - aws
+  - identity and access management
+  - cloud
 ---
 
 IAM misconfigurations are behind some of the biggest cloud breaches in recent history. In March 2021, MobiKwik suffered a 100 million user data breach traced back to a single leaked AWS access key. Getting IAM right isn't optional: it's the foundation of everything you build in the cloud. In this post, I'll cover what AWS IAM is, walk through creating and assuming an IAM role with a scoped S3 policy, and show how to use CloudFormation to enforce an MFA-gated IAM baseline across an entire account.

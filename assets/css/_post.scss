@@ -349,8 +349,20 @@
       font-size: 19px;
     }
 
-    // Tables
+    // Tables: real table layout so rows always fill the full width.
+    // (_elements.scss makes tables display:block for scrolling, which let short tables
+    // shrink and leave empty space on the right.) Wide tables scroll inside
+    // .table-scroll, a wrapper added by the script in _layouts/post.html.
+    .table-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: $spacing-lg 0;
+
+      > table { margin: 0; }
+    }
+
     table {
+      display: table;
       width: 100%;
       margin: $spacing-lg 0;
       border-collapse: collapse;

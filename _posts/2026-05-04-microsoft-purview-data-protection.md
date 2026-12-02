@@ -2,8 +2,12 @@
 layout: post
 title:  "Microsoft Purview Data Protection"
 date:   2026-05-04
-categories: Cybersecurity
-tags: [Microsoft Azure, cloud]
+categories: Cloud Security
+tags:
+  - cybersecurity
+  - microsoft purview
+  - cloud
+  - microsoft
 ---
 
 ## Your company’s data has a leak. Here’s how Microsoft is trying to fix it.

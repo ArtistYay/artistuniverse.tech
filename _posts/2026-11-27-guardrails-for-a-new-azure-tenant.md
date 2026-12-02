@@ -2,11 +2,14 @@
 layout: post
 title: 'Guardrails for a new Azure tenant: budgets, policies and one Owner'
 date: 2026-11-27 14:00:00 -0500
-categories: Cybersecurity
+categories: Cloud Security
 tags:
-  - Cybersecurity
-  - Microsoft Azure
-  - Identity and Access Management
+  - cybersecurity
+  - microsoft azure
+  - identity and access management
+  - microsoft entra id
+  - cloud
+  - microsoft
 ---
 
 Before building anything real in my Azure tenant, I put guardrails on cost and on where things can run. A month later, after a round of monitoring work had piled up extra role assignments, I cut access back down: temporary roles removed, one subscription Owner, and an emergency account with no standing Azure access at all.

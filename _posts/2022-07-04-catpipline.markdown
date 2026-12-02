@@ -2,9 +2,11 @@
 layout: post
 title: "CatPipeline: Building an AWS CI/CD Pipeline"
 date: 2022-07-04 19:22:54 +0000
-categories: Cybersecurity
-tags: [aws,cloud]
-author: admin
+categories: DevOps
+tags:
+  - devops
+  - aws
+  - cloud
 ---
 
 Ever wanted to see code go from a git commit to a running container in production automatically? This is the lab for you. Based on Adrian Cantrill's CatPipeline demo, this walkthrough builds a full CI/CD pipeline on AWS using CodeCommit, CodeBuild, ECR, ECS Fargate, and an Application Load Balancer. It's hands-on, it's practical, and yes it deploys pictures of cats. Let's jump in!

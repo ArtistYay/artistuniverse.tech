@@ -4,9 +4,9 @@ title: 'Segmenting a lab network with pfSense VLANs and RFC 1918 rules'
 date: 2026-11-27 10:00:00 -0500
 categories: Cybersecurity
 tags:
-  - Cybersecurity
-  - Networking
-  - pfSense
+  - cybersecurity
+  - networking
+  - pfsense
 ---
 
 Everything in my lab runs on one Proxmox host behind a pfSense VM. I wanted three networks instead of one: servers, workstations and management, with workstations allowed to reach only what they need on the domain controller, and internet access that means the internet and nothing internal.

@@ -2,9 +2,12 @@
 layout: post
 title: "IAM Privilege Escalation by Policy Rollback"
 date: 2022-06-13 20:01:41 +0000
-categories: Cybersecurity
-tags: [aws,cloud]
-author: admin
+categories: Cloud Security
+tags:
+  - cybersecurity
+  - aws
+  - cloud
+  - identity and access management
 ---
 
 What if a low-privilege AWS user could silently grant themselves administrator access without creating new credentials or modifying any resources directly? This is exactly what the **IAM Privilege Escalation by Policy Rollback** scenario demonstrates. In this CloudGoat lab, we start as an IAM user named Raynor with minimal permissions and exploit a subtle but dangerous IAM misconfiguration to achieve full admin rights.

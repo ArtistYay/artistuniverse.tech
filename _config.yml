@@ -34,6 +34,13 @@ plugins:
   - jekyll-sitemap
   - jekyll-paginate
 
+# Post URLs: fixed, so changing a post's categories never changes its address.
+# (Without this, Jekyll puts categories in the URL, and "Cloud Security" becomes
+# /cloud/security/... because a space splits it into two categories.)
+# Keeps every URL that was live before Dec 2026. A single post can override this
+# with its own `permalink:` in front matter.
+permalink: /cybersecurity/:year/:month/:day/:title:output_ext
+
 # Pagination
 paginate: 10
 paginate_path: "/page:num/"

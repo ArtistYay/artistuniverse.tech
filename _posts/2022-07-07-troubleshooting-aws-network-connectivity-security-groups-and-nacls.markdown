@@ -2,9 +2,12 @@
 layout: post
 title: "Troubleshooting AWS Network Connectivity: Security Groups and NACLs"
 date: 2022-07-07 17:11:39 +0000
-categories: Cybersecurity
-tags: [aws,cloud]
-author: admin
+categories: Cloud Security
+tags:
+  - cybersecurity
+  - aws
+  - networking
+  - cloud
 ---
 
 Network misconfigurations are one of the most common reasons an EC2 instance can't reach the internet — or be reached from it. In this lab, a junior administrator deployed a VPC with multiple instances, but Instance 3 has no internet connectivity and they can't figure out why. As the senior administrator, it's my job to troubleshoot and restore connectivity so the instance can be pinged and accessed via SSH. Here's how I worked through it.
