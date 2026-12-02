@@ -59,7 +59,7 @@ $shadow-lg: 0 4px 20px rgba(0, 0, 0, 0.1);
 $shadow-gold: 0 8px 20px rgba(212, 175, 55, 0.2);
 
 // Page width for main content (home, tags, etc). Raise to fill more of wide screens, lower for less.
-$page-max-width: 1440px;
+$page-max-width: 1720px; // was 1440px; raised Dec 2026 so big monitors look like the MacBook
 // Article pages only: wider, so the TOC sits further left and the sidebar further right
 // (equal whitespace on both sides). Raise to push both outward, lower to pull both in.
 $article-page-max-width: 1720px;
