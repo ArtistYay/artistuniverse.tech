@@ -8,3 +8,4 @@ CLAUDE.md
 *.claude
 # Private resume folder (personal + other people's documents). Never commit.
 Resume/
+.vscode/settings.json

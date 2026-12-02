@@ -125,6 +125,7 @@ I was scared before I started and I'm sometimes scared now. What helps is a patt
 3. Read how the existing alerts are built before you write your own.
 4. Look at real data and see what the activity looks like before you write a rule for it.
 5. Document as you go. You may be the first person to write any of it down.
+
 ---
  
 # Part two: days 31 to 60
@@ -191,6 +192,7 @@ Two things from Microsoft's docs I didn't know before this month:
  
 - In Copilot Studio, each agent has its own [content moderation level](https://learn.microsoft.com/microsoft-copilot-studio/knowledge-copilot-studio#moderation). It filters harm categories like hate and violence, not business topics. An agent can be perfectly polite while doing something it shouldn't.
 - Purview's [default DLP policy for Microsoft 365 Copilot](https://learn.microsoft.com/purview/dlp-microsoft365-copilot-location-default-policy) ships in simulation mode, which logs matches without blocking anything. Whether yours is still in simulation mode is worth knowing.
+
 ### My first AI alert
  
 One of Microsoft's built-in alerts fired for a potential jailbreak attempt in Copilot. I didn't write the rule behind it. It comes with the product, and my part was triage. The SIEM only holds metadata about AI interactions. The prompt itself lives in the data protection tool, so that's where I read it. Someone had asked how to set permissions on a database feature that can run operating system commands. It's a risky feature, but it was a reasonable question, so I didn't escalate it. The alert name sounded much worse than the prompt behind it, and I couldn't have judged either one without reading the prompt.
@@ -233,6 +235,7 @@ So I missed both Day 60 deliverables as I'd written them. The plan assumed build
 3. Decide whether you're looking at a threat or a policy violation before you choose where a detection goes.
 4. Check whether it already exists.
 5. Write down working agreements, even informal ones.
+
 ---
  
 # Part three: days 61 to 90
@@ -292,6 +295,7 @@ Not done:
 - A test case in the case management system.
 - The narrower version of the hunt.
 - A Day 90 summary for my manager.
+
 ## Did the process get easier?
  
 That was my manager's measure from the first interview. When I started, nobody had written down how shadow AI detection worked, "shadow AI" wasn't a list of anything specific, and most of the gaps had no owner because nobody knew they were there. Now there's a written map, a list of named targets, an assessment that says who owns AI alerts in each tool, and eight gaps that were found and fixed. I think that counts as easier. I'll find out whether he agrees when I send him the summary I still owe him.
