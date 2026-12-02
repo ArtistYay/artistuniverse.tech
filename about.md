@@ -10,21 +10,21 @@ hide_title: true
   <div class="about-row">
     <img src="/assets/images/cloud.gif" alt="" class="icon-gif gif-lightbox">
     <p>
-      I am a <strong>Security Engineer</strong> specializing in cloud and AI. I've been at it for four years now spanning from different industries like financial services, healthcare, media, and real estate.
+      I am a <strong>security engineer</strong> specializing in cloud and AI. I've been at it for four years now spanning from different industries like financial services, healthcare, media, and real estate.
     </p>
   </div>
 
   <div class="about-row">
     <img src="/assets/images/security.gif" alt="" class="icon-gif gif-lightbox">
     <p>
-      Mostly focused in Microsoft 365 & Azure Security but I am knowledgable in AWS as well.
+      Microsoft 365 and Azure security are my home turf. I get around AWS just fine, so I'm not lost when I leave home.
     </p>
   </div>
 
   <div class="about-row">
     <img src="/assets/images/open.gif" alt="" class="icon-gif gif-lightbox">
     <p>
-      Currently open to <strong> full-time Cloud and AI Security Engineering roles</strong>.
+      Currently open to <strong> full-time Cloud and AI Security Engineering roles</strong>. Fully remote, permanent roles where I build and ship defensive AI and cloud security automation in a cloud environment, on a team that values working systems over reports. No advisory, consulting, or MSSP work with decks as the deliverable. No GRC, audit, or SOC 2 as the main duty. No heavy on-call or first-responder incident response.
     </p>
   </div>
 </div>

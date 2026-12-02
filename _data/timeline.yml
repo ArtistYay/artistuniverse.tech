@@ -130,6 +130,7 @@
   learned: "Networking in depth: designing, configuring and troubleshooting wired and wireless networks, DNS and DHCP, network security, and recovery planning."
   org: CompTIA
   date: 2025-12-06
+#  status: expired # expired 2028-12-06
   link: https://www.credly.com/badges/269e7830-1d35-4329-97f0-73819857b39f/public_url
   link_label: Credly badge
 
@@ -155,6 +156,7 @@
   learned: "The IT support basics everything else sits on: hardware and operating system configuration, backup and recovery, malware removal and troubleshooting."
   org: CompTIA
   date: 2025-02-08
+#  status: expired # expired 2028-12-06  
   link: https://www.credly.com/badges/28f8dfde-634a-4f4e-88f7-a19c0b30e793/public_url
   link_label: Credly badge
 
@@ -164,8 +166,6 @@
   org: HashiCorp
   date: 2023-12-31
   status: expired   # expired 2025-12-31
-  link: https://www.credly.com/badges/50905ba4-5750-4f8e-96bc-0e045e2c0f90/public_url
-  link_label: Credly badge
 
 - type: certification
   title: "Microsoft Certified: Azure AI Fundamentals (AI-900)"
@@ -197,14 +197,13 @@
   org: Amazon Web Services
   date: 2023-09-30
   status: expired   # expired 2026-09-30
-  link: https://www.credly.com/badges/44b4e974-5cbc-467f-a900-ba0c99e31362/public_url
-  link_label: Credly badge
 
 - type: certification
   title: CompTIA Cloud+ ce
   learned: "Running cloud infrastructure: provisioning and deployment, cloud service models, security, business continuity and troubleshooting. Also earned the CompTIA Secure Cloud Professional stackable."
   org: CompTIA
   date: 2024-02-29
+#  status: expired # expired 2027-02-28
   summary: Also earned the CompTIA Secure Cloud Professional (CSCP) stackable certification.
   link: https://www.credly.com/badges/b4fc037f-253b-4ce6-b8b2-261a67f23070/public_url
   link_label: Credly badge
@@ -214,6 +213,7 @@
   learned: "Core security across the board: threats and vulnerabilities, access control, cryptography, risk management and incident response. My first security certification."
   org: CompTIA
   date: 2021-01-28
+  status: expired # expired 2027-01-28
   link: https://www.credly.com/badges/a6487a0d-26bb-486e-b7da-d8c78263f772/public_url
   link_label: Credly badge
 
@@ -223,7 +223,7 @@
   org: Amazon Web Services
   date: 2022-01-01
   precision: year
-  status: expired
+  status: expired # expired 2025-06-11
 
 - type: certification
   title: Splunk Core Certified User
@@ -231,7 +231,7 @@
   org: Splunk
   date: 2021-01-01
   precision: year
-  status: expired
+  status: expired # expired 2024-11-04
 
 # Microsoft certs below are not on Credly. Dates from the Microsoft Learn
 # transcript, verified 2026-11-16.
