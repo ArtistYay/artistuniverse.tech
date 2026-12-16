@@ -11,7 +11,7 @@ tags:
 
 I recently interviewed for an AI security engineer role. The team does application security for AI, which means they review new AI agent products before customers ever touch them. I've been doing AI security for a few months now, and almost all of it has been on the Microsoft/detection side. So I had a lot to learn and not a lot of time.
 
-Back in 2024 I wrote about an interview I didn't get, and going back over the questions afterward taught me more than the interview did. This time I started writing before the interview. Most of this post is about how I prepared and what I learned along the way, and the end covers how the interview actually went.
+Back in 2024 I wrote about an [interview I didn't get](https://artistuniverse.tech/interviewing/2024/05/11/turning-an-interview-rejection-into-a-learning-opportunity.html), and going back over the questions afterward taught me more than the interview did. This time I started writing before the interview. Most of this post is about how I prepared and what I learned along the way, and the end covers how the interview actually went.
 
 ## Start with what every job description repeats
 
